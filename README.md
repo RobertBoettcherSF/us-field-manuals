@@ -44,7 +44,7 @@ Each guide cites the edition it uses. Small-group roles stay in. Battalion and b
 | [Map reading and land navigation](guides/map-reading.md) | FM 3-25.26, *Map Reading and Land Navigation* | 18 January 2005, Change 1 of 30 August 2006 | A |
 | [Mountaineering](guides/mountaineering.md) | TC 3-97.61, *Military Mountaineering* | 26 November 2025 | A |
 | [Cold weather](guides/cold-weather.md) | TC 21-3, *Soldier's Handbook for Individual Operations and Survival in Cold-Weather Areas* | 30 September 2025 | A |
-| [Physical readiness](guides/physical-readiness.md) | FM 7-22, *Holistic Health and Fitness* | 1 October 2020 (Change 2 is dated 7 August 2025; the guide follows the 1 October 2020 text) | A |
+| [Physical readiness](guides/physical-readiness.md) | FM 7-22, *Holistic Health and Fitness* | 1 October 2020, incorporating Change 2 (cover 1 August 2025; APD record 7 August 2025). Its test is superseded: the Army Fitness Test replaced the ACFT on 1 June 2025, so the guide uses generic movements | A |
 | [Leadership](guides/leadership.md) | ADP 6-22, *Army Leadership and the Profession* | 31 July 2019, including Change 2 of 6 February 2025 | A |
 | [Field hygiene](guides/field-hygiene.md) | TC 4-02.3, *Field Hygiene and Sanitation* | 6 May 2015 | A |
 
