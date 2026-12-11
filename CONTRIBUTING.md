@@ -58,3 +58,7 @@ Group size, roles, and division of labour stay in when they apply to a small gro
 Leave out large-scale logistics only. That means battalion and brigade staffing, trainer counts, and facility sizes. A school class size, a performance-team manning table, and the square footage of a training building do not help a small group work, and they stay out.
 
 If a Distribution A manual is mostly about how a large unit is organized, catalogue it and do not summarize that organization. You may still write a guide from the small-group roles and individual practices in a Distribution A source you actually read.
+
+### Units
+
+Write everything in metric by default: distance in km or m, mass in kg, volume in litres, area in square metres, time in minutes, temperature in °C, speed in km/h, and running or marching pace in min/km. Convert a manual's imperial figures with sensible rounding (20 lb → 9 kg, 2 mi → 3.2 km, 3 mph → 4.8 km/h, 1 qt → about 1 L). Give the original imperial figure only in parentheses after the metric value, and only when you are quoting or reporting the manual's own number, for example "at least 3.3 litres (3.5 quarts)".
