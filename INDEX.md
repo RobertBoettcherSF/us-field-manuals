@@ -66,7 +66,7 @@ Status `unknown` means the edition was read, but the active product map did not 
 | --- | --- | --- | --- | --- | --- | --- |
 | ADP 6-22 | ARMY LEADERSHIP AND THE PROFESSION | 2019-07-31 | current | A | no | [guides/leadership.md](guides/leadership.md) |
 | ATP 6-22.1 | PROVIDING FEEDBACK: COUNSELING–COACHING–MENTORING | 2024-02-13 | current | unknown | no |  |
-| FM 6-22 | DEVELOPING LEADERS | 2022-11-01 | current | unknown | no |  |
+| FM 6-22 | DEVELOPING LEADERS | 2022-11-01 | current | A | no | [guides/developing-leaders.md](guides/developing-leaders.md) |
 | TC 6-22.6 | EMPLOYEE ENGAGEMENT | 2017-05-15 | current | unknown | no |  |
 
 4 entries.
