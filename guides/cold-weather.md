@@ -8,17 +8,17 @@ The preface points to ATP 3-90.97, *Mountain Warfare and Cold Weather Operations
 
 ## How cold the circular means
 
-The circular calls weather cold from 39°F (4°C) down through −40°F (−40°C) and below, and it groups it in five zones:
+The circular calls weather cold from 4°C (39°F) down through −40°C (−40°F) and below, and it groups it in five zones:
 
-| Zone | Name | Range as printed |
+| Zone | Name | Range (as printed in °F) |
 | --- | --- | --- |
-| I | Wet cold | +39°F to +20°F (4°C to −7°C) |
-| II | Dry cold | +19°F to −4°F (−7°C to −20°C) |
-| III | Intense cold | −5°F to −25°F (−20°C to −32°C) |
-| IV | Extreme cold | −25°F to −40°F (−32°C to −40°C) |
-| V | Hazardous cold | −40°F (−40°C) and below |
+| I | Wet cold | 4°C to −7°C (+39°F to +20°F) |
+| II | Dry cold | −7°C to −20°C (+19°F to −4°F) |
+| III | Intense cold | −21°C to −32°C (−5°F to −25°F) |
+| IV | Extreme cold | −32°C to −40°C (−25°F to −40°F) |
+| V | Hazardous cold | −40°C (−40°F) and below |
 
-The Fahrenheit edges are printed as in the circular, including the one-degree step from zone II to zone III and the shared −25°F boundary of zones III and IV. Wet cold is the miserable one: near freezing, wet, and windy. Dry cold is easier to live in if you stay dry. The circular treats temperatures below −40°F as requiring extensive preparation. Without that preparation, do not be there.
+The circular prints the edges in Fahrenheit; they are given in parentheses as printed, including the one-degree step from zone II to zone III and the shared −32°C (−25°F) boundary of zones III and IV. Celsius values are rounded to whole degrees. Wet cold is the miserable one: near freezing, wet, and windy. Dry cold is easier to live in if you stay dry. The circular treats temperatures below −40°C (−40°F) as requiring extensive preparation. Without that preparation, do not be there.
 
 Wind chill is temperature plus wind. The air temperature alone will not tell you when exposed skin freezes. The circular puts a practical chart in its physical-care chapter. Use a current chart from a weather service when you are actually outside, and read the circular's chart beside it.
 
@@ -36,7 +36,7 @@ What that means in practice:
 
 ## Water, food, and the traps
 
-The circular says to drink at least 3.5 quarts (3.3 litres) of water a day in this environment. Thirst is a late signal, and cold hides it. Do not eat snow as a drink. The circular's reasons are that it lowers core temperature and that the air in it can make you sick to your stomach. Melt snow first, with a heat source that is not your body, and treat the water. See [field hygiene](field-hygiene.md) for the idea that field water is unsafe until it is disinfected, and [survival](survival.md) for the survival publication's named purification methods.
+The circular says to drink at least 3.3 litres (3.5 quarts) of water a day in this environment. Thirst is a late signal, and cold hides it. Do not eat snow as a drink. The circular's reasons are that it lowers core temperature and that the air in it can make you sick to your stomach. Melt snow first, with a heat source that is not your body, and treat the water. See [field hygiene](field-hygiene.md) for the idea that field water is unsafe until it is disinfected, and [survival](survival.md) for the survival publication's named purification methods.
 
 Eat even when you are not hungry. The circular treats calories as nearly continuous in the cold, and hot food as part of performance rather than a reward.
 
