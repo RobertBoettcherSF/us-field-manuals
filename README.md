@@ -46,6 +46,7 @@ Each guide cites the edition it uses. Small-group roles stay in. Battalion and b
 | [Cold weather](guides/cold-weather.md) | TC 21-3, *Soldier's Handbook for Individual Operations and Survival in Cold-Weather Areas* | 30 September 2025 | A |
 | [Physical readiness](guides/physical-readiness.md) | FM 7-22, *Holistic Health and Fitness* | 1 October 2020, incorporating Change 2 (cover 1 August 2025; APD record 7 August 2025). Its test is superseded: the Army Fitness Test replaced the ACFT on 1 June 2025, so the guide uses generic movements | A |
 | [Leadership](guides/leadership.md) | ADP 6-22, *Army Leadership and the Profession* | 31 July 2019, including Change 2 of 6 February 2025 | A |
+| [Developing leaders](guides/developing-leaders.md) | FM 6-22, *Developing Leaders* | 1 November 2022, including Change 2 of 20 February 2025. Parts of chapters 2, 3 and 5 come from two copyrighted handbooks, so the guide paraphrases and cites them; groups of 15 or fewer | A |
 | [Field hygiene](guides/field-hygiene.md) | TC 4-02.3, *Field Hygiene and Sanitation* | 6 May 2015 | A |
 
 The current map-reading publication, TC 3-25.26 (15 November 2013), is distribution code C. The guide uses the last Distribution A edition of FM 3-25.26 and does not summarize the circular. FM 21-76 (5 June 1992) is the older public survival manual; the guide uses ATP 3-50.21. FM 3-05.70 (17 May 2002) is inactive and was not approved for unlimited release, so it is not a guide source.
