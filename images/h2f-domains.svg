@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="800" height="800" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="bold" fill="#222">Five Readiness Domains (FM 7-22, ch. 3)</text>
+<g fill-opacity="0.35" stroke-width="3">
+<circle cx="400" cy="300" r="170" fill="#e4572e" stroke="#b33a17"/>
+<circle cx="533" cy="397" r="170" fill="#f3a712" stroke="#b97d00"/>
+<circle cx="482" cy="553" r="170" fill="#29a35a" stroke="#1d7741"/>
+<circle cx="318" cy="553" r="170" fill="#4a7fd1" stroke="#2f5ea8"/>
+<circle cx="267" cy="397" r="170" fill="#8e5ac8" stroke="#6a3fa0"/>
+</g>
+<g font-size="24" font-weight="bold" text-anchor="middle" fill="#222">
+<text x="400" y="190">Physical</text>
+<text x="650" y="370">Nutritional</text>
+<text x="560" y="690">Mental</text>
+<text x="240" y="690">Spiritual</text>
+<text x="150" y="370">Sleep</text>
+</g>
+<circle cx="400" cy="440" r="62" fill="#ffffff" fill-opacity="0.85" stroke="#222" stroke-width="2"/>
+<text x="400" y="436" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Readiness</text>
+<text x="400" y="460" text-anchor="middle" font-size="13" fill="#444">all five overlap</text>
+<text x="400" y="770" text-anchor="middle" font-size="14" fill="#666">Based on FM 7-22 Holistic Health and Fitness (public domain). Diagram MIT, us-field-manuals.</text>
+</svg>
