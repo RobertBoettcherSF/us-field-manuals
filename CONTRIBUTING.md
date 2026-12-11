@@ -51,8 +51,10 @@ Guides are original. They are not extracts.
 
 ### What a guide keeps
 
-Keep only what a civilian can take and apply to work more efficiently regardless of conditions.
+Keep what a civilian can take and apply to work more efficiently regardless of conditions.
 
-Leave out Army-specific logistics. That includes staffing numbers, trainer counts, unit structures, and facility sizes. Examples of what does not belong in a guide: how many people are on a field sanitation team, how many instructors a school authorizes, how a battalion or a patrol base is organized, and how large a training facility is. The same publication can still contribute a habit, a priority order, or a limit that a person can use at work, on the road, or outdoors.
+Group size, roles, and division of labour stay in when they apply to a small group. Civilians usually work in groups of up to about 15 people. Team- and squad-level roles belong in a guide: a buddy system, who checks the water, who stays with an injured person, who watches the hazard, who navigates, who stays active on a halt. Do not invent a headcount the source did not state. If the source names a small-team size, you may include it.
 
-If a Distribution A manual is mostly unit organization, catalogue it and do not base a guide on that organization. Point the guide at the individual practice, from a Distribution A source you actually read.
+Leave out large-scale logistics only. That means battalion and brigade staffing, trainer counts, and facility sizes. A school class size, a performance-team manning table, and the square footage of a training building do not help a small group work, and they stay out.
+
+If a Distribution A manual is mostly about how a large unit is organized, catalogue it and do not summarize that organization. You may still write a guide from the small-group roles and individual practices in a Distribution A source you actually read.

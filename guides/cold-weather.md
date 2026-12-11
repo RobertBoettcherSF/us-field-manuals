@@ -1,6 +1,6 @@
 # Cold weather
 
-How to stay effective in the cold instead of losing the day to wet clothes, dehydration, or a halt that never ends. Weapons, patrol routine, and unit drills from the circular are left out.
+How to stay effective in the cold instead of losing the day to wet clothes, dehydration, or a halt that never ends. Weapons drills are left out. Who stays active in a small group stays in.
 
 **Basis.** Training Circular 21-3, *Soldier's Handbook for Individual Operations and Survival in Cold-Weather Areas*, 30 September 2025. The edition states: approved for public release; distribution is unlimited. It supersedes TC 21-3, 17 March 1986. Official PDF: [Army Publishing Directorate](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45217-TC_21-3-000-WEB-1.pdf).
 
@@ -44,6 +44,6 @@ Heaters, stoves, and engines in a closed tent or a vehicle produce carbon monoxi
 
 ## Moving and stopping
 
-Cold clothing is heavy, hearing and vision get worse inside a hood, and people start to hibernate in the sleeping bag. The circular describes groups neglecting simple tasks because the shelter is warmer than the job. The counter you can apply anywhere is a time limit on halts and a pace that does not soak the clothes.
+Cold clothing is heavy, hearing and vision get worse inside a hood, and people start to hibernate in the sleeping bag. The circular describes groups neglecting simple tasks because the shelter is warmer than the job. In a small group, name who stays active on a halt, put a time limit on the halt, and keep a pace that does not soak the clothes. Do not let the whole group climb into sleeping bags at once.
 
 Navigation is harder: batteries die, blowing snow hides the ground, and daylight is short. See [map reading](map-reading.md). Turn around while you still have light and a margin of warmth.

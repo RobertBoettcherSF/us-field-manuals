@@ -1,6 +1,6 @@
 # Map reading and land navigation
 
-How to know where you are and waste less time getting there, on foot or in a vehicle, in any weather. Unit training plans from the manual are left out. This is not a copy of the manual.
+How to know where you are and waste less time getting there, on foot or in a vehicle, in any weather. A pair can split the work: one reads the map, the other checks pace and direction. School training plans are left out. This is not a copy of the manual.
 
 **Basis.** Field Manual 3-25.26, *Map Reading and Land Navigation*, 18 January 2005, with Change 1 dated 30 August 2006. GlobalSecurity's copy of that edition states: approved for public release; distribution is unlimited. [That page](https://www.globalsecurity.org/military/library/policy/army/fm/3-25-26/index_2006.html) is the source for the date, the change date, and the distribution statement.
 

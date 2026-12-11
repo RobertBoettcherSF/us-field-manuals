@@ -1,6 +1,6 @@
 # Physical readiness
 
-How to keep the capacity to work when the week is long, the travel is bad, or the task is physical. Performance-team staffing, trainer ratios, and facility sizes in the manual are left out. This is not a workout program and it does not copy the manual's load tables.
+How to keep the capacity to work when the week is long, the travel is bad, or the task is physical. A training partner is enough of a group. Performance-team staffing, trainer ratios, and facility sizes in the manual are left out. This is not a workout program and it does not copy the manual's load tables.
 
 **Basis.** Field Manual 7-22, *Holistic Health and Fitness*, 1 October 2020. Distribution A: approved for public release; distribution is unlimited. The edition states that it supersedes chapters 1 through 6 and appendix D of FM 7-22, 26 October 2012. The 2012 title was not restated on that line. A public copy of the 1 October 2020 text is hosted by the Department of Defense at [media.defense.gov](https://media.defense.gov/2023/Jul/27/2003268908/-1/-1/1/H2F-FM-7-22-2020.PDF). The Army Publishing Directorate record, [PUB_ID 1020968](https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1020968), also records Change 1 on 8 October 2020 and Change 2 on 7 August 2025. This guide follows the 1 October 2020 text that was read. It may not reflect Change 2.
 

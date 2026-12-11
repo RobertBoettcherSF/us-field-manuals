@@ -1,6 +1,6 @@
 # Survival
 
-Practices you can use to keep working when you are cut off, wet, or lost. Staffing, unit organization, and facility details from the publication are left out. This is not a substitute for training or for calling for rescue.
+Practices you can use to keep working when you are cut off, wet, or lost, alone or in a small group. Battalion-scale staffing and facilities are left out. This is not a substitute for training or for calling for rescue.
 
 **Basis.** Army Techniques Publication 3-50.21, *Survival*, 18 September 2018. Distribution A: approved for public release; distribution is unlimited. Official copy: [Army Publishing Directorate](https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1005316) and the [PDF](https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN12086_ATP%203-50x21%20FINAL%20WEB%202.pdf).
 
@@ -30,7 +30,7 @@ Stress in isolation shows up as trouble deciding, low energy, irritability, with
 
 ## A short order of work
 
-1. **Get out of immediate danger and count people.** Treat life-threatening bleeding before anything else. The order of bleeding, airway, breathing, circulation, and warmth is in [first aid](first-aid.md) and in a real course, not in a remembered gadget.
+1. **Get out of immediate danger and count people.** If you are more than one, split the next minute: one person treats life-threatening bleeding, another watches the hazard and counts heads again. The order of bleeding, airway, breathing, circulation, and warmth is in [first aid](first-aid.md) and in a real course, not in a remembered gadget.
 2. **Protect body temperature.** In the cold, that means fire and shelter before you wander off looking for food. Wet clothing steals heat. In the heat, shade and water come first.
 3. **Make water safe.** The publication tells isolated people to purify water from natural sources. The methods it names are iodine tablets, bleach, and boiling for five minutes. Use the doses in the publication or on the product label. Do not invent a bleach dose. Do not drink untreated surface water because you are thirsty.
 4. **Signal and stay findable.** A planned meeting point beats an unplanned walk. Stay put when someone knows where to look, unless staying is more dangerous than moving.

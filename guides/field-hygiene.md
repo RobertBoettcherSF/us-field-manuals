@@ -1,10 +1,10 @@
 # Field hygiene and sanitation
 
-Habits that keep you working when the water is questionable, the toilets are improvised, or the group is living close together. Unit sanitation teams, staffing, and facility sizes from the publications are left out. This does not copy disinfectant tables.
+Habits that keep you working when the water is questionable, the toilets are improvised, or a small group is living close together. Name who does the checks. Battalion staffing and facility sizes are left out. This does not copy disinfectant tables.
 
 **Basis for the individual measures.** Training Circular 4-02.3, *Field Hygiene and Sanitation*, 6 May 2015. Distribution A: approved for public release; distribution is unlimited. It supersedes FM 21-10 / MCRP 4-11.1D, 21 June 2000. The 2000 title was not restated on that line. Official record: [Army Publishing Directorate](https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=105251). PDF: [tc4_02x3](https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf).
 
-ATP 4-25.12, *Unit Field Sanitation Teams*, is Distribution A and is in the catalogue. It describes how a unit organizes that work. That organization is not summarized here.
+ATP 4-25.12, *Unit Field Sanitation Teams*, is Distribution A and is in the catalogue. What a small group can take from that title is the job, not a manning table: sanitation is a named person's work. The habits below are from TC 4-02.3. No headcount is given here, because the team-structure publication was not the source of those habits.
 
 ## Why it matters
 
@@ -26,4 +26,4 @@ Dirty water, shared bedding, and skipped handwashing take people out of the work
 
 ## Before the group is sick
 
-Decide, before anyone is ill, who checks the water, where waste goes, and what you will do in the heat or cold you actually have. "Everyone will be careful" is how camps get sick.
+Before anyone is ill, name who checks the water, who handles waste, and who watches the heat or cold you actually have. Those are jobs for people in the group, not for a medical company. "Everyone will be careful" is how camps get sick.

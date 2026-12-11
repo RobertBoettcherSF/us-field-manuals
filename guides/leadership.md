@@ -1,6 +1,6 @@
 # Leadership
 
-What you can apply to get work done with other people, in an office or in the field. Rank, formal authority, and institutional structure from the publication are left out.
+What you can apply to get work done with other people, in an office or in the field, including a group of up to about 15. Rank and institutional authority are left out. Who leads, who develops the others, and who checks the result are not.
 
 **Basis.** Army Doctrine Publication 6-22, *Army Leadership and the Profession*, 31 July 2019, including Change 2 dated 6 February 2025. Distribution A: approved for public release; distribution is unlimited. Official PDF: [Army Publishing Directorate](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42975-ADP_6-22-002-WEB-8.pdf). The publication supersedes ADP 6-22 and ADRP 6-22, both dated 1 August 2012, and ADRP 1, 14 June 2015. The Army Publishing Directorate also records Change 1 on 25 November 2019.
 
