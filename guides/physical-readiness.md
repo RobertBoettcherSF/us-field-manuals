@@ -8,6 +8,8 @@ The catalogue also lists ATP 7-22.01, *Holistic Health and Fitness Testing* (12 
 
 ## Five domains, one readiness
 
+![Five overlapping rings: physical, nutritional, mental, spiritual and sleep readiness, with readiness at the centre](../images/h2f-domains.svg)
+
 The manual says readiness is met when five domains are trained together. The same split is what you can apply to ordinary work:
 
 - **Physical readiness.** Strength, endurance, and power enough for the tasks, not an abstract gym score.
