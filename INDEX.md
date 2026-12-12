@@ -76,7 +76,7 @@ Status `unknown` means the edition was read, but the active product map did not 
 | Number | Title | Edition | Status | Distribution | Listed only | Guide |
 | --- | --- | --- | --- | --- | --- | --- |
 | ADP 7-0 | TRAINING | 2024-04-29 | current | unknown | no |  |
-| FM 7-0 | TRAINING | 2021-06-14 | current | unknown | no |  |
+| FM 7-0 | TRAINING | 2021-06-14 | current | A | no | [guides/training-management.md](guides/training-management.md) |
 | MCRP 7-20A.1 | SIMULATION TRAINING GUIDE | unknown | current | publicly-releasable | no |  |
 | MCRP 7-20A.3 | SIMULATION TRAINING GUIDE | unknown | current | publicly-releasable | no |  |
 | MCRP 7-20B.1 | OPERATIONAL TRAINING RANGES REQUIRED CAPABILITIES | unknown | current | publicly-releasable | no |  |
